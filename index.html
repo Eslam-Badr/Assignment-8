@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body class="bg-warning-subtle">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary position-fixed start-0 end-0 top-0 py-2 z-3">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse d-flex justify-content-between align-items-center" id="navbarNav">
+                <div>
+                    <div class="d-flex justify-content-center align-items-center">
+                        <div class="p-2 m-auto rounded-circle bg-danger bg-opacity-75 me-2"><i
+                                class="fa-solid fa-utensils text-white"></i></div>
+                        <div>
+                            <h3 class="m-0 fs-4 fw-bolder">What's For Dinner</h3>
+                            <span>Your daily meal inspiration</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="">
+                    <div class="d-flex justify-content-between align-content-center gap-3">
+                        <button type="button" class="border-0 bg-transparent">
+                            <i class="fa-solid fa-bookmark fs-5 text-secondary"></i>
+                        </button>
+                        <button type="button" class="border-0 bg-transparent">
+                            <i class="fa-solid fa-clock-rotate-left fs-5 text-secondary"></i>
+                        </button>
+                        <button type="button" class="border-0 bg-transparent">
+                            <i class="fa-solid fa fa-gear fs-5 text-secondary"></i>
+                        </button>
+                        <div class="" style="width: 40px; height: inherit;">
+                            <img src="img/avatar-4.jpg" class="w-100 rounded-circle" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-5">
+        <section class="my-5">
+            <div class="container">
+                <div class="row my-5">
+                    <div class="col-12 col-lg-5 position-relative p-0">
+                        <div class="inner rounded-3">
+                            <div>
+                                <div>
+                                    <img class="recipe-pic w-100 object-fit-cover rounded-start-4 "
+                                        src="img/recipe (1).jpeg" alt="" id="recipePic">
+                                </div>
+                                <div
+                                    class="d-flex justify-content-center align-items-center gap-2 position-absolute top-0 start-0 bg-white rounded-pill p-2 m-4">
+                                    <i class="fa-solid fa-star text-warning"></i>
+                                    <span id="rate" class="fw-bolder">4.7</span>
+                                    <span id="reviews">(367 reviews)</span>
+                                </div>
+
+                                <div
+                                    class="bottom-badge px-5 py-4 bg-white rounded-4 d-flex justify-content-between align-items-center me-4">
+                                    <div class="d-flex flex-column justify-content-center align-items-center">
+                                        <i class="fa-solid fa-clock text-danger-emphasis fs-4"></i>
+                                        <span class="text-secondary">Prep Time</span>
+                                        <span id="prepTime" class="fw-bolder">15 min</span>
+                                    </div>
+                                    <div class="d-flex flex-column justify-content-center align-items-center">
+                                        <i class="fa-solid fa-fire-burner text-danger fs-4"></i>
+                                        <span class="text-secondary">Cook Time</span>
+                                        <span id="cookTime" class="fw-bolder">25 min</span>
+                                    </div>
+                                    <div class="d-flex flex-column justify-content-center align-items-center">
+                                        <i class="fa-solid fa-users text-primary fs-4"></i>
+                                        <span class="text-secondary">Serving</span>
+                                        <span id="serve" class="fw-bolder">4 people</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-7 bg-white">
+                        <div class="inner m-4">
+                            <div>
+                                <span id="level"
+                                    class="bg-success-subtle text-success rounded-pill py-1 px-2 fs-14 fw-semibold me-2">Intermediate</span>
+                                <span id="country"
+                                    class="bg-primary-subtle text-primary rounded-pill py-1 px-2 fs-14 fw-semibold">Asian</span>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <h2 id="recipeName" class="fw-bolder">Teriyaki Chicken Bowl</h2>
+                                <div class="d-flex justify-content-center align-items-center gap-2">
+                                    <div class="p-2 bg-danger-subtle rounded-2">
+                                        <i class="fa-solid fa-bookmark"></i>
+                                    </div>
+                                    <div class="p-2 bg-danger-subtle rounded-2">
+                                        <i class="fa-solid fa-share-nodes"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p id="discreption" class="text-secondary">Sweet and savory chicken over rice with
+                                vegetables</p>
+                        </div>
+
+                        <nav>
+                            <div class="nav nav-underline justify-content-around" id="nav-tab" role="tablist">
+                                <button class="nav-link active" id="nav-ingredients-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-ingredients" type="button" role="tab"
+                                    aria-controls="nav-ingredients" aria-selected="true"><i
+                                        class="fa-solid fa-list-check"></i> Ingredients</button>
+                                <button class="nav-link" id="nav-instruction-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-instruction" type="button" role="tab"
+                                    aria-controls="nav-instruction" aria-selected="false"><i
+                                        class="fa-solid fa-book-open"></i> Instructions</button>
+                                <button class="nav-link" id="nav-nutrition-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-nutrition" type="button" role="tab"
+                                    aria-controls="nav-nutrition" aria-selected="false"><i
+                                        class="fa-solid fa-chart-pie"></i> Nutrition</button>
+                                <button class="nav-link" id="nav-tips-tab" data-bs-toggle="tab"
+                                    data-bs-target="#nav-tips" type="button" role="tab" aria-controls="nav-tips"
+                                    aria-selected="false"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+
+                            </div>
+                        </nav>
+                        <div class="tab-content" id="nav-tabContent">
+                            <div class="tab-pane fade show active" id="nav-ingredients" role="tabpanel"
+                                aria-labelledby="nav-ingredients-tab" tabindex="0">
+
+                                <div class="container bg-warning-subtle p-4 rounded-3 my-4">
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-ingredients">1</span>
+                                        <p id="step1">12 lasagna sheets</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-ingredients">2</span>
+                                        <p id="step2">500g ground beef</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-ingredients">3</span>
+                                        <p id="step3">400g canned tomatoes</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-ingredients">4</span>
+                                        <p id="step4">1 onion, diced</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-ingredients">5</span>
+                                        <p id="step5">2 carrots, diced</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-ingredients">6</span>
+                                        <p id="step6">500ml béchamel sauce</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-ingredients">7</span>
+                                        <p id="step7">200g mozzarella, grated</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-ingredients">8</span>
+                                        <p id="step8">100g parmesan cheese</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="tab-pane fade" id="nav-instruction" role="tabpanel"
+                                aria-labelledby="nav-instruction-tab" tabindex="0">
+
+                                <div class="container p-4 rounded-3 mt-5">
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-instruction">1</span>
+                                        <p id="instruct1">Cook ground beef with onion and carrots until browned. Add tomatoes and simmer for 30 minutes.</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-instruction">2</span>
+                                        <p id="instruct2">Cook lasagna sheets according to package directions. Drain and set aside.</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-instruction">3</span>
+                                        <p id="instruct3">Preheat oven to 180°C (350°F).</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-instruction">4</span>
+                                        <p id="instruct4">In a baking dish, layer: meat sauce, lasagna sheets, béchamel sauce. Repeat 3-4 times.</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-instruction">5</span>
+                                        <p id="instruct5">Top final layer with béchamel, mozzarella, and parmesan cheese.</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-instruction">6</span>
+                                        <p id="instruct6">Bake for 45 minutes until golden and bubbly. Let rest 10 minutes before serving.</p>
+                                    </div>
+                                    <div class="d-flex justify-content-start align-items-center gap-2 mb-2">
+                                        <span class="round-instruction">7</span>
+                                        <p id="instruct7">Enjoy</p>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="tab-pane fade" id="nav-nutrition" role="tabpanel"
+                                aria-labelledby="nav-nutrition-tab" tabindex="0">
+
+                                <div class="container py-3 my-3">
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <div
+                                                class="d-flex justify-content-between align-items-center bg-secondary bg-opacity-10 p-3 rounded ">
+                                                <div>
+                                                    <div class="d-inline-block p-2 bg-danger-subtle rounded me-2">
+                                                        <i class="fa-solid fa-fire text-danger"></i>
+                                                    </div>
+                                                    <span>Calories</span>
+                                                </div>
+                                                <div>
+                                                    <span id="colory" class="fw-bolder">650 kcal</span>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-6">
+                                            <div
+                                                class="d-flex justify-content-between align-items-center bg-secondary bg-opacity-10 p-3 rounded ">
+                                                <div>
+                                                    <div class="d-inline-block p-2 bg-primary-subtle rounded me-2">
+                                                        <i class="fa-solid fa-dumbbell text-primary"></i>
+                                                    </div>
+                                                    <span>Protein</span>
+                                                </div>
+                                                <div>
+                                                    <span id="protein" class="fw-bolder">38g</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="tab-pane fade mt-3" id="nav-tips" role="tabpanel" aria-labelledby="nav-tips-tab"
+                                tabindex="0">
+
+                                <p id="tip1" class="bg-warning-subtle p-3 rounded"><i
+                                        class="fa-solid fa-circle-check text-warning"></i> Don't press down on burgers
+                                    while cooking - keeps them juicy</p>
+                                <p id="tip2" class="bg-warning-subtle p-3 rounded"><i
+                                        class="fa-solid fa-circle-check text-warning"></i> Make indent in center to
+                                    prevent burger from puffing up</p>
+
+
+                            </div>
+
+                            <br>
+                            <div>
+                                <button type="button" class="btn btn-success" onclick="changeRecipe()">Try Another
+                                    Recipe</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
